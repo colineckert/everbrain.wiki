@@ -28,7 +28,7 @@ updated_at | datetime | not null
 
 - `notebook_id` references `notebooks`
 - index on `notebook_id`
-- has many 'tags' through 'note_tags`
+- has many `tags` through `note_tags`
 
 
 ### `notebooks`
@@ -55,7 +55,7 @@ updated_at | datetime | not null
 
 - `author_id` references `users`
 - index on `[:name, :author_id], unique: true`
-- has many 'notes' through 'note_tags`
+- has many `notes` through `note_tags`
 
 
 ### `note_tags`
