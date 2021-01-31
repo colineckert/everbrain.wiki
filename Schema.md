@@ -39,7 +39,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 - `author_id` references `users`
-- index on `[name, author_id], unique: true`
+- index on `[:name, :author_id], unique: true`
 
 
 ### `tags`
@@ -52,7 +52,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 - `author_id` references `users`
-- index on `[name, author_id], unique: true`
+- index on `[:name, :author_id], unique: true`
 
 
 ### `note_tags`
@@ -66,4 +66,4 @@ updated_at | datetime | not null
 
 - `note_id` references `notes`
 - `tag_id` references `tags`
-- index on `[note_id, tag_id], unique: true`
+- index on `[:note_id, :tag_id], unique: true`
