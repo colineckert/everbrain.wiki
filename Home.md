@@ -5,4 +5,4 @@ Welcome to the Everbrain wiki, an [Evernote](https://evernote.com/) clone!
 - [Schema](https://github.com/colineckert/everbrain/wiki/Schema)
 - [Sample State](https://github.com/colineckert/everbrain/wiki/Sample-State)
 - Frontend Routes & Components
-- Backend Routes
+- [Backend Routes](https://github.com/colineckert/everbrain/wiki/Backend-Routes)
