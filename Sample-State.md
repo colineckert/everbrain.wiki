@@ -86,7 +86,7 @@
     errors: {
       login: ["Incorrect email or password"],
       notebookForm: ["Notebook name already exists"],
-      tagForm: ["Tag name already exists"]
+      tagForm: ["Tag name already exists"],
       newAccountForm: ["An account associated with this email address already exists"]
     },
     session: { currentUserId: 7 }
