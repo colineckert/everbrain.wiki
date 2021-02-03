@@ -20,22 +20,19 @@
         id: 3,
         title: "The One Ring",
         body: "Apparently, it's precious",
-        notebookId: 5,
-        tagIds: [6],
+        notebookId: 5
       },
       14: {
         id: 14,
         title: "Gondor",
         body: "I miss it sometimes, but I can't be king.",
-        notebookId: 21,
-        tagIds: [8],
+        notebookId: 21
       },
       15: {
         id: 15,
         title: "Frodo's whereabouts",
         body: "Last seen at the Prancing Pony",
-        notebookId: 5,
-        tagIds: [6, 10],
+        notebookId: 5
       }
     },
     notebooks: {
@@ -62,14 +59,12 @@
       6: {
         id: 6,
         name: "Important",
-        authorId: 5,
-        noteIds: [11, 15]
+        authorId: 5
       },
       8: {
-        id: 6,
+        id: 8,
         name: "Low Priority",
         authorId: 7
-        noteIds: 14
       }
     },
     noteTags: {
