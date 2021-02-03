@@ -36,6 +36,6 @@ Everbrain, an Evernote clone, lets users create, edit, and search notes that are
 - Searching function uses debouncing to autocomplete search results
 
 #### Feature 2: Reminders (2 days)
-- Users can add/remove date/time reminders to/from notes
+- Users can add/remove reminders to/from notes
 - Reminder notifications appear in the "Reminders" notebook section
 - Reminders section conditionally appears only if user has active reminders
