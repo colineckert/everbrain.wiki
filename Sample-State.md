@@ -78,7 +78,7 @@
     },
     ui: {
       loading: true/false,
-      saving: true/false
+      modal: true/false
     },
     errors: {
       login: ["Incorrect email or password"],
