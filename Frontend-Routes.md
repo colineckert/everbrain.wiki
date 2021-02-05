@@ -6,7 +6,7 @@
 - `/signup` - create new account
   - `SessionForm`
 - `/demo` - login as demo user
-  - `DemoLoginForm` 
+  - `SessionForm` - demo login represented with a button
 - `/notebooks` - render user's notebooks
   - `NotebookIndexContainer`
     - `NotebookIndex` - show list of user's notebooks
@@ -18,27 +18,27 @@
       - `NotesList`
         - `NotesListItem`
 - `/notes` - show all user's notes
-  - `NotesSidebarContainer`
+  - `NotesIndexContainer`
     - `NoteIndex`
       - `NotesList`
   - `EditorContainer`
     - `Editor` - default to show most recently updated note
 - `/notebook/:notebookId/:noteId` - render selected note to edit
-  - `NotesSidebarContainer`
+  - `NotesIndexContainer`
     - `NoteIndex`
       - `NotesList`
         - `NotesListItem` - highlight selected note
   - `EditorContainer`
     - `Editor`- show selected note title and body
-- `/notes?tag=:tag_id` - show all notes filtered by tag
-  - `NotesSidebarContainer`
+- `/notes/:tagId` - show all notes filtered by tag
+  - `NotesIndexContainer`
     - `NoteIndex` - filtered by `tagId`
       - `NotesList`
         - `NotesListItem`
   - `EditorContainer`
     - `Editor`- show content of first note in filtered list
-- `/notebooks/:notebook_id/notes?tag=:tag_id` - shows notes in notebook filtered by tag
-  - `NotesSidebarContainer`
+- `/notebooks/:notebook_id/notes/:tagId` - shows notes in notebook filtered by tag
+  - `NotesIndexContainer`
     - `NoteIndex` - filtered by `notebookId` and `tagId`
       - `NotesList`
         - `NotesListItem`
