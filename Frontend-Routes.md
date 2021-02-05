@@ -1,6 +1,6 @@
 ### Frontend Routes & Components
 - `/`
-  - Home
+  - `Splash`
 - `/login` - login existing user
   - `SessionForm` 
 - `/signup` - create new account
