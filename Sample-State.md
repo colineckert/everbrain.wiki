@@ -5,12 +5,14 @@
       3: {
          id: 3,
          email: "gandalf@aol.com",
-         full_name: "Gandalf the Grey"
+         full_name: "Gandalf the Grey",
+         notebookIds: [5, 7, 16]
       },
       7: {
          id: 7,
          email: "strider@gmail.com",
-         full_name: "Aragorn II Elessar Telcontar"
+         full_name: "Aragorn II Elessar Telcontar",
+         notebookIds: [13, 21]
       }
     },
     notes: {
@@ -37,17 +39,20 @@
       5: {
         id: 5,
         name: "Research Topics",
-        authorId: 5
+        authorId: 5,
+        noteIds: [3, 8, 32]
       },
       21: {
         id: 21,
         name: "Places",
-        authorId: 7
+        authorId: 7,
+        noteIds: [12, 14, 30]
       },
       32: {
         id: 32,
         name: "Fellowship Members",
-        authorId: 5
+        authorId: 5,
+        noteIds: [11, 14]
       }
     },
     tags: {
