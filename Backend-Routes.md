@@ -28,7 +28,3 @@
 - `POST /api/tags` - creates tag
 - `PATCH /api/tags/:id` - updates tag
 - `DELETE /api/tags/:id` - deletes tag
-
-### `note_tags`
-- `POST /api/:note_id/tags` - adds tag to note
-- `DELETE /api/:note_id/tags/:tag_id` - removes tag from note
