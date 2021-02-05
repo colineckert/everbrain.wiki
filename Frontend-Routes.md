@@ -1,12 +1,12 @@
 ### Frontend Routes & Components
 - `/`
   - Home
-- `/login` 
-  - `SessionForm` - create new account
-- `/signup`
-  - `SessionForm` - login existing user
-- `/demo`
-  - `DemoLoginForm` - login as demo user
+- `/login` - login existing user
+  - `SessionForm` 
+- `/signup` - create new account
+  - `SessionForm`
+- `/demo` - login as demo user
+  - `DemoLoginForm` 
 - `/notebooks` - render user's notebooks
   - `MainNavContainer`
   - `NotebookIndexContainer`
