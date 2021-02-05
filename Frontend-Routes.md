@@ -9,18 +9,20 @@
   - `DemoLoginForm` 
 - `/notebooks` - render user's notebooks
   - `NotebookIndexContainer`
+    - `NotebookIndex` - show list of user's notebooks
 - `/notebooks/:notebookId`- show selected notebook and notes
   - `NotebookShowContainer`
     - `NotebookShow`
   - `NotesSidebarContainer`
     - `NoteIndex`
       - `NotesList`
+        - `NotesListItem`
 - `/notes` - show all user's notes
   - `NotesSidebarContainer`
     - `NoteIndex`
       - `NotesList`
   - `EditorContainer`
-    - `Editor`
+    - `Editor` - default to show most recently updated note
 - `/notebook/:notebookId/:noteId` - render selected note to edit
   - `NotesSidebarContainer`
     - `NoteIndex`
@@ -31,8 +33,16 @@
 - `/notes?tag=:tag_id` - show all notes filtered by tag
   - `NotesSidebarContainer`
     - `NoteIndex` - filtered by `tagId`
+      - `NotesList`
+        - `NotesListItem`
+  - `EditorContainer`
+    - `Editor`- show content of first note in filtered list
 - `/notebooks/:notebook_id/notes?tag=:tag_id` - shows notes in notebook filtered by tag
   - `NotesSidebarContainer`
     - `NoteIndex` - filtered by `notebookId` and `tagId`
+      - `NotesList`
+        - `NotesListItem`
+  - `EditorContainer`
+    - `Editor`- show content of first note in filtered list
 
-_Note that a `NavContainer` and `Nav` component will be visible at all front-end routes._
+_Note that a `NavContainer` and `Nav` component will be present at all front-end routes._
