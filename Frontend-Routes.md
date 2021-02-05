@@ -1,1 +1,31 @@
-todo
+### Frontend Routes & Components
+- `/`
+  - Home
+- `/login` 
+  - `SessionForm` - create new account
+- `/signup`
+  - `SessionForm` - login existing user
+- `/demo`
+  - `DemoLoginForm` - login as demo user
+- `/notebooks` - render user's notebooks
+  - `MainNavContainer`
+  - `NotebookIndexContainer`
+- `/notebooks/:notebookId`- show selected notebook and notes
+  - `MainNavContainer`
+  - `NotebookShowContainer`
+    - `NotebookShow`
+  - `NotesIndex`
+    - `NotesList`
+- `/notes` - show all user's notes
+  - `MainNavContainer`
+  - `NotesSidebarContainer`
+  - `EditorContainer`
+- `/notebook/:notebookId/:noteId` - render selected note to edit
+  - `MainNavContainer`
+  - `NotesSidebarContainer`
+    - `NoteIndex`
+      - `NotesList`
+        - `NotesListItem`
+  - `EditorContainer`
+    - `Editor`
+
