@@ -1,19 +1,17 @@
 ### Frontend Routes & Components
 - `/`
   - `Splash`
-- `/login` - login existing user
+- `/login` - login existing user (includes button for demo login)
   - `SessionForm` 
 - `/signup` - create new account
   - `SessionForm`
-- `/demo` - login as demo user
-  - `SessionForm` - demo login represented with a button
 - `/notebooks` - render user's notebooks
   - `NotebookIndexContainer`
     - `NotebookIndex` - show list of user's notebooks
 - `/notebooks/:notebookId`- show selected notebook and notes
   - `NotebookShowContainer`
     - `NotebookShow`
-  - `NotesSidebarContainer`
+  - `NotesIndexContainer`
     - `NoteIndex`
       - `NotesList`
         - `NotesListItem`
