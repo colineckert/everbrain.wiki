@@ -7,13 +7,13 @@ Everbrain, an Evernote clone, lets users create, edit, and search notes that are
 - Users can use a guest login to demo the app
 - Users can't use certain features without first logging in (creating notes, notebooks, and tags)
 
-### 3. Notes (02/12/2020, 2 days)
-- Users can create, edit, and delete basic text notes
-
-### 4. Notebooks (02/14/2020, 2 days [Sat-Sun])
+### 3. Notebooks (02/12/2020, 2 days)
 - Users can create, delete, and rename notebooks
-- Users can add/remove notes to/from notebooks and view all notes in a notebook
 - Users can favorite/create shortcuts to notebooks
+
+### 4. Notes (02/14/2020, 2 days [Sat-Sun])
+- Users can create, edit, and delete basic text notes
+- Users can add/remove notes to/from notebooks and view all notes in a notebook
 
 ### 5. Tags (02/16/2020, 2 days)
 - Users can create, delete, and rename tags
