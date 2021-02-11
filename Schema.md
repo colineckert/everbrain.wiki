@@ -16,6 +16,19 @@ column name | data type | details
 - has many `notes` through `notebooks`
 
 
+### `notebooks`
+column name | data type | details
+------------ | ------------- | -------------
+`id` | integer | not null, primary key
+`name` | string | not null, unique, indexed
+`author_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+- `author_id` references `users`
+- index on `[:name, :author_id], unique: true`
+
+
 ### `notes`
 column name | data type | details
 ------------ | ------------- | -------------
@@ -29,19 +42,6 @@ column name | data type | details
 - `notebook_id` references `notebooks`
 - index on `notebook_id`
 - has many `tags` through `note_tags`
-
-
-### `notebooks`
-column name | data type | details
------------- | ------------- | -------------
-`id` | integer | not null, primary key
-`name` | string | not null, unique, indexed
-`author_id` | integer | not null, indexed, foreign key
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
-
-- `author_id` references `users`
-- index on `[:name, :author_id], unique: true`
 
 
 ### `tags`
