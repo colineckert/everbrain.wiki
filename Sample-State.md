@@ -84,8 +84,8 @@
       modal: true/false
     },
     errors: {
-      login: ["Incorrect email or password"],
-      notebookForm: ["Notebook name already exists"],
+      session: ["Incorrect email or password"],
+      notebook: ["Notebook name already exists"],
       tagForm: ["Tag name already exists"],
       newAccountForm: ["An account associated with this email address already exists"]
     },
