@@ -33,7 +33,7 @@ column name | data type | details
 column name | data type | details
 ------------ | ------------- | -------------
 `id` | integer | not null, primary key
-`title` | string | not null
+`title` | string | 
 `body` | text | not null
 `notebook_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
